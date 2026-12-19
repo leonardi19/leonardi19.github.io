@@ -94,11 +94,11 @@ window.PORTFOLIO_DATA = {
         title: { fr: "03 · Congrès", en: "03 · Congress Talks" },
         desc: { fr: "12 pièces · SoBePed, JSIO 4, AsInAIHB, JS1", en: "12 files · SoBePed, JSIO 4, AsInAIHB, JS1" },
         files: [
-          { title: "SoBePed 2026 · CO-21 — Anémie néonatale", url: "assets/credentials/03_Attestations_Communications_Congres/03_Attestation_CO21_SoBePed_2026_Anemie_Neonatale.pdf" },
-          { title: "SoBePed 2026 · CO-22 — Bilirubinométrie transcutanée", url: "assets/credentials/03_Attestations_Communications_Congres/04_Attestation_CO22_SoBePed_2026_Bilirubinometrie.pdf" },
-          { title: "SoBePed 2026 · CO-71 — Paludisme grave", url: "assets/credentials/03_Attestations_Communications_Congres/05_Attestation_CO71_SoBePed_2026_Paludisme_Grave.pdf" },
-          { title: "SoBePed 2026 · CO-72 — Épidémie de rougeole", url: "assets/credentials/03_Attestations_Communications_Congres/06_Attestation_CO72_SoBePed_2026_Rougeole.pdf" },
-          { title: "SoBePed 2026 · CO-73 — Détresse respiratoire nourrisson", url: "assets/credentials/03_Attestations_Communications_Congres/07_Attestation_CO73_SoBePed_2026_Detresse_Respiratoire_Nourrisson.pdf" },
+          { title: "SoBePed 2026 — Anémie néonatale", url: "assets/credentials/03_Attestations_Communications_Congres/03_Attestation_CO21_SoBePed_2026_Anemie_Neonatale.pdf" },
+          { title: "SoBePed 2026 — Bilirubinométrie transcutanée", url: "assets/credentials/03_Attestations_Communications_Congres/04_Attestation_CO22_SoBePed_2026_Bilirubinometrie.pdf" },
+          { title: "SoBePed 2026 — Paludisme grave", url: "assets/credentials/03_Attestations_Communications_Congres/05_Attestation_CO71_SoBePed_2026_Paludisme_Grave.pdf" },
+          { title: "SoBePed 2026 — Épidémie de rougeole", url: "assets/credentials/03_Attestations_Communications_Congres/06_Attestation_CO72_SoBePed_2026_Rougeole.pdf" },
+          { title: "SoBePed 2026 — Détresse respiratoire nourrisson", url: "assets/credentials/03_Attestations_Communications_Congres/07_Attestation_CO73_SoBePed_2026_Detresse_Respiratoire_Nourrisson.pdf" },
           { title: "4es JSIO / IFSIO 2025 — Antibiotiques & paludisme grave", url: "assets/credentials/03_Attestations_Communications_Congres/08_Attestation_JSIO4_IFSIO_2025_Antibiotiques_Paludisme.pdf" },
           { title: "4es JSIO / IFSIO 2025 — Rougeole CHUD-B/A", url: "assets/credentials/03_Attestations_Communications_Congres/09_Attestation_JSIO4_IFSIO_2025_Rougeole.pdf" },
           { title: "1res JS AsInAIHB 2025 — Participation & 2 comms VSPEP (3 pages)", url: "assets/credentials/03_Attestations_Communications_Congres/10_Attestations_AsInAIHB_2025_Participation_et_2_Comms_VSPEP.pdf" },
@@ -191,7 +191,7 @@ window.PORTFOLIO_DATA = {
       ],
       heroHighlights: [
         { tag: "Thèse de Doctorat · 2024", metric: "889", title: "Thèse N° 1230 — Mention Honorable", desc: "Nouveau-nés analysés sous CPAP · Efficacité et pronostic en réanimation néonatale.", nav: "publications", query: "1230", tone: "ink" },
-        { tag: "6e Congrès SoBePed · Déc. 2026", metric: "05", title: "Communications orales certifiées", desc: "CO-21, CO-22, CO-71, CO-72, CO-73 présentées à Cotonou avec QR codes vérifiés.", nav: "publications", query: "SoBePed", tone: "petrol" },
+        { tag: "6e Congrès SoBePed · Déc. 2026", metric: "05", title: "Communications orales certifiées", desc: "Présentées au Palais des Congrès de Cotonou avec attestations QR vérifiées.", nav: "publications", query: "SoBePed", tone: "petrol" },
         { tag: "Dossier Officiel · 2026", metric: "34", title: "Titres & certificats archivés", desc: "Diplômes M.D./DES/DFMS, ONMB 4460, stages hospitaliers et 12 attestations de congrès.", nav: "cv", query: "", tone: "ivory" }
       ],
       trajLabels: [
@@ -309,7 +309,7 @@ window.PORTFOLIO_DATA = {
       ],
       heroHighlights: [
         { tag: "M.D. Thesis · 2024", metric: "889", title: "Thesis No. 1230 — Honorable Mention", desc: "Newborns analyzed on CPAP · Effectiveness and mortality predictors in neonatal ICU.", nav: "publications", query: "1230", tone: "ink" },
-        { tag: "6th SoBePed · Dec. 2026", metric: "05", title: "QR-verified oral presentations", desc: "CO-21, CO-22, CO-71, CO-72, CO-73 presented at Palais des Congrès, Cotonou.", nav: "publications", query: "SoBePed", tone: "petrol" },
+        { tag: "6th SoBePed · Dec. 2026", metric: "05", title: "QR-verified oral presentations", desc: "Presented at Palais des Congrès, Cotonou, with QR-verified certificates.", nav: "publications", query: "SoBePed", tone: "petrol" },
         { tag: "Verified Dossier · 2026", metric: "34", title: "Official credentials & certificates", desc: "M.D./DES/DFMS degrees, ONMB 4460, clinical rotations, and 12 congress certificates.", nav: "cv", query: "", tone: "ivory" }
       ],
       trajLabels: [
@@ -428,7 +428,7 @@ window.PORTFOLIO_DATA = {
 
   news: {
     fr: [
-      { date: "Déc. 2026", badge: "Congrès", badgeClass: "badge-oral", text: "Présentation de 5 communications orales (CO-21, CO-22, CO-71, CO-72, CO-73) au 6e Congrès de la Société Béninoise de Pédiatrie (SoBePed), Cotonou, et autorisation d'inscription au DU de Drépanocytose (CHU de Martinique)." },
+      { date: "Déc. 2026", badge: "Congrès", badgeClass: "badge-oral", text: "Présentation de 5 communications orales au 6e Congrès de la Société Béninoise de Pédiatrie (SoBePed), Cotonou, et autorisation d'inscription au DU de Drépanocytose (CHU de Martinique)." },
       { date: "Nov. 2026", badge: "DFMS", badgeClass: "badge-thesis", text: "Prise de fonction en DFMS de Pédiatrie (Réanimation néonatale et pédiatrique) au CHU de Martinique — site MFME, Fort-de-France." },
       { date: "Avr.–Juil. 2026", badge: "Stage DES", badgeClass: "badge-poster", text: "Rotation clinique à l'Unité d'Oncologie Pédiatrique (UOP) du CHU Ouémé-Plateau (CHUOP), Porto-Novo." },
       { date: "Fév.–Avr. 2026", badge: "Stage DES", badgeClass: "badge-poster", text: "Rotation clinique en Néphrologie pédiatrique (CUPGM) au CNHU Hubert Koutoukou Maga (CNHU-HKM), Cotonou." },
@@ -436,7 +436,7 @@ window.PORTFOLIO_DATA = {
       { date: "Juin 2024", badge: "Thèse & Article", badgeClass: "badge-published", text: "Soutenance de thèse de Doctorat d'État en Médecine (N° 1230, Mention Honorable) sur la CPAP néonatale et publication dans J Afr Pediatr Genet Med." }
     ],
     en: [
-      { date: "Dec. 2026", badge: "Congress", badgeClass: "badge-oral", text: "Presented 5 oral communications (CO-21, CO-22, CO-71, CO-72, CO-73) at the 6th SoBePed Congress, Cotonou; received enrollment authorization for the University Diploma in Sickle Cell Disease (CHU de Martinique)." },
+      { date: "Dec. 2026", badge: "Congress", badgeClass: "badge-oral", text: "Presented 5 oral communications at the 6th SoBePed Congress, Cotonou; received enrollment authorization for the University Diploma in Sickle Cell Disease (CHU de Martinique)." },
       { date: "Nov. 2026", badge: "DFMS", badgeClass: "badge-thesis", text: "Started DFMS residency in Pediatric and Neonatal Intensive Care at University Hospital of Martinique (MFME), Fort-de-France." },
       { date: "Apr.–Jul. 2026", badge: "Residency", badgeClass: "badge-poster", text: "Clinical rotation in Pediatric Oncology (UOP) at CHU Ouémé-Plateau (CHUOP), Porto-Novo, Benin." },
       { date: "Feb.–Apr. 2026", badge: "Residency", badgeClass: "badge-poster", text: "Clinical rotation in Pediatric Nephrology (CUPGM) at CNHU Hubert Koutoukou Maga (CNHU-HKM), Cotonou." },
@@ -458,14 +458,14 @@ window.PORTFOLIO_DATA = {
         title: "2. Infectiologie pédiatrique, épidémies et pathologies tropicales graves",
         status: "Cohortes 2021–2025",
         summary: "Analyse de grandes séries hospitalières pédiatriques au nord du Bénin portant sur le paludisme grave de l'enfant, la pertinence de la prescription antibiotique concomitante, l'épidémie de rougeole (2022–2025), les co-infections rougeole–tuberculose et le dépistage systématique du VIH.",
-        finding: "Travaux présentés au 6e Congrès SoBePed 2026 (CO-71 sur le paludisme grave 2021–2025 ; CO-72 sur la rougeole 2022–2025), aux JSIO 4 (2025) et publiés dans J Afr Pediatr Genet Med (2024).",
+        finding: "Travaux présentés au 6e Congrès SoBePed 2026 (paludisme grave 2021–2025 ; rougeole 2022–2025), aux JSIO 4 (2025) et publiés dans J Afr Pediatr Genet Med (2024).",
         tags: ["Paludisme grave", "Rougeole", "Antibiothérapie", "VIH pédiatrique", "Épidémiologie"]
       },
       {
         title: "3. Hématologie néonatale, ictère et pathologies respiratoires du nourrisson",
         status: "Valorisation en cours",
         summary: "Étude de l'anémie néonatale et de l'évolution de l'hémoglobine chez le grand prématuré (2024–2025), validation des performances diagnostiques de la bilirubinométrie transcutanée non invasive chez le nouveau-né et exploration des détresses respiratoires du nourrisson (1–30 mois).",
-        finding: "Trois communications orales dédiées au Congrès SoBePed 2026 (CO-21, CO-22, CO-73), orientées vers l'optimisation du monitorage non invasif et la réduction des prélèvements invasifs en néonatologie.",
+        finding: "Trois communications orales dédiées au Congrès SoBePed 2026, orientées vers l'optimisation du monitorage non invasif et la réduction des prélèvements invasifs en néonatologie.",
         tags: ["Anémie du prématuré", "Bilirubinométrie", "Néonatologie", "Nourrisson"]
       },
       {
@@ -488,14 +488,14 @@ window.PORTFOLIO_DATA = {
         title: "2. Pediatric Infectious Diseases & Tropical Critical Care",
         status: "2021–2025 Cohorts",
         summary: "Large hospital-based epidemiological and prognostic cohorts in northern Benin covering severe pediatric malaria, empirical antibiotic stewardship, pediatric measles outbreaks (2022–2025), measles–tuberculosis co-infection, and systematic pediatric HIV screening.",
-        finding: "Presented at the 6th SoBePed Congress 2026 (CO-71 on severe malaria 2021–2025; CO-72 on measles 2022–2025), JSIO 4 (2025), and published in J Afr Pediatr Genet Med (2024).",
+        finding: "Presented at the 6th SoBePed Congress 2026 (severe malaria 2021–2025; measles 2022–2025), JSIO 4 (2025), and published in J Afr Pediatr Genet Med (2024).",
         tags: ["Severe Malaria", "Measles", "Antibiotic Stewardship", "Pediatric HIV", "Epidemiology"]
       },
       {
         title: "3. Neonatal Hematology, Jaundice & Infant Respiratory Care",
         status: "Active Research",
         summary: "Evaluation of neonatal anemia and hemoglobin trajectories in very preterm infants (2024–2025), diagnostic accuracy of transcutaneous bilirubinometry in newborns, and etiology/prognosis of acute respiratory distress in infants aged 1–30 months.",
-        finding: "Three oral presentations at the 2026 SoBePed Congress (CO-21, CO-22, CO-73), advancing non-invasive bedside monitoring in neonatal units.",
+        finding: "Three oral presentations at the 2026 SoBePed Congress, advancing non-invasive bedside monitoring in neonatal units.",
         tags: ["Preterm Anemia", "Transcutaneous Bilirubin", "Neonatology", "Infants"]
       },
       {
@@ -513,7 +513,7 @@ window.PORTFOLIO_DATA = {
       id: "co21-sobeped-2026",
       year: 2026,
       category: "oral",
-      code: "CO-21 · SoBePed 2026",
+      code: "SoBePed 2026",
       credentialKey: "co21_sobeped",
       status: { fr: "Communication orale", en: "Oral presentation" },
       statusClass: "badge-oral",
@@ -532,14 +532,14 @@ window.PORTFOLIO_DATA = {
   booktitle = {6e Congr{\`e}s de la Soci{\'e}t{\'e} B{\'e}ninoise de P{\'e}diatrie (SoBePed)},
   year      = {2026},
   address   = {Cotonou, Benin},
-  note      = {Communication orale CO-21}
+  note      = {Communication orale}
 }`
     },
     {
       id: "co22-sobeped-2026",
       year: 2026,
       category: "oral",
-      code: "CO-22 · SoBePed 2026",
+      code: "SoBePed 2026",
       credentialKey: "co22_sobeped",
       status: { fr: "Communication orale", en: "Oral presentation" },
       statusClass: "badge-oral",
@@ -558,14 +558,14 @@ window.PORTFOLIO_DATA = {
   booktitle = {6e Congr{\`e}s de la Soci{\'e}t{\'e} B{\'e}ninoise de P{\'e}diatrie (SoBePed)},
   year      = {2026},
   address   = {Cotonou, Benin},
-  note      = {Communication orale CO-22}
+  note      = {Communication orale}
 }`
     },
     {
       id: "co71-sobeped-2026",
       year: 2026,
       category: "oral",
-      code: "CO-71 · SoBePed 2026",
+      code: "SoBePed 2026",
       credentialKey: "co71_sobeped",
       status: { fr: "Communication orale", en: "Oral presentation" },
       statusClass: "badge-oral",
@@ -584,14 +584,14 @@ window.PORTFOLIO_DATA = {
   booktitle = {6e Congr{\`e}s de la Soci{\'e}t{\'e} B{\'e}ninoise de P{\'e}diatrie (SoBePed)},
   year      = {2026},
   address   = {Cotonou, Benin},
-  note      = {Communication orale CO-71}
+  note      = {Communication orale}
 }`
     },
     {
       id: "co72-sobeped-2026",
       year: 2026,
       category: "oral",
-      code: "CO-72 · SoBePed 2026",
+      code: "SoBePed 2026",
       credentialKey: "co72_sobeped",
       status: { fr: "Communication orale", en: "Oral presentation" },
       statusClass: "badge-oral",
@@ -610,14 +610,14 @@ window.PORTFOLIO_DATA = {
   booktitle = {6e Congr{\`e}s de la Soci{\'e}t{\'e} B{\'e}ninoise de P{\'e}diatrie (SoBePed)},
   year      = {2026},
   address   = {Cotonou, Benin},
-  note      = {Communication orale CO-72}
+  note      = {Communication orale}
 }`
     },
     {
       id: "co73-sobeped-2026",
       year: 2026,
       category: "oral",
-      code: "CO-73 · SoBePed 2026",
+      code: "SoBePed 2026",
       credentialKey: "co73_sobeped",
       status: { fr: "Communication orale", en: "Oral presentation" },
       statusClass: "badge-oral",
@@ -636,7 +636,7 @@ window.PORTFOLIO_DATA = {
   booktitle = {6e Congr{\`e}s de la Soci{\'e}t{\'e} B{\'e}ninoise de P{\'e}diatrie (SoBePed)},
   year      = {2026},
   address   = {Cotonou, Benin},
-  note      = {Communication orale CO-73}
+  note      = {Communication orale}
 }`
     },
     {
