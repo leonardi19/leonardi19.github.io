@@ -8,6 +8,11 @@
   <meta name="author" content="Mahuna Jean-Léonardi Djossou" />
   <meta name="theme-color" content="#07161D" />
 
+  <!-- Security Hardening (active even on GitHub Pages where custom HTTP headers are ignored) -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; style-src-elem 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-src 'self'; object-src 'self'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+
   <!-- Open Graph -->
   <meta property="og:type" content="profile" />
   <meta property="og:title" content="Dr Mahuna Jean-Léonardi DJOSSOU, M.D. — Portfolio Académique" />

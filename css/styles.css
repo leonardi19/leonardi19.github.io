@@ -621,6 +621,42 @@ html[data-theme="dark"] .icon-moon { display: none; }
   padding: 52px 0 88px;
 }
 
+.editorial-section--bento {
+  padding-top: 64px;
+  padding-bottom: 64px;
+}
+
+.cred-file-count {
+  font-size: 0.72rem;
+  color: rgba(244, 247, 248, 0.68);
+}
+
+.cv-bullets--wide {
+  font-size: 0.99rem;
+  max-width: 78ch;
+  margin-bottom: 48px;
+}
+
+.cv-bullets--service {
+  font-size: 0.96rem;
+  max-width: 78ch;
+}
+
+.cv-service-block {
+  margin-top: 56px;
+}
+
+.tag--lg {
+  padding: 7px 14px;
+  font-size: 0.78rem;
+}
+
+.form-note {
+  font-size: 0.78rem;
+  color: var(--ink-faint);
+  margin: 12px 0 0;
+}
+
 .editorial-section--rule {
   border-top: 1px solid var(--line);
 }

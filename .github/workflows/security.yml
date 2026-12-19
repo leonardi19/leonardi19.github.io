@@ -1,0 +1,57 @@
+name: Security Scan
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+  schedule:
+    - cron: "0 6 * * 1"
+
+permissions:
+  actions: read
+  contents: read
+  security-events: write
+
+jobs:
+  codeql-js:
+    name: CodeQL (JavaScript)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Initialize CodeQL
+        uses: github/codeql-action/init@v3
+        with:
+          languages: javascript
+
+      - name: Perform CodeQL Analysis
+        uses: github/codeql-action/analyze@v3
+        with:
+          category: "/language:javascript"
+
+  # Optionnel — Pentest IA Strix (à activer après ajout des secrets STRIX_LLM et LLM_API_KEY)
+  # strix-scan:
+  #   name: Strix AI Security Scan
+  #   runs-on: ubuntu-latest
+  #   if: github.event_name == 'pull_request'
+  #   steps:
+  #     - uses: actions/checkout@v4
+  #       with:
+  #         fetch-depth: 0
+  #     - name: Install Strix
+  #       run: curl -sSL https://strix.ai/install | bash
+  #     - name: Run Strix Scan
+  #       env:
+  #         STRIX_LLM: ${{ secrets.STRIX_LLM }}
+  #         LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+  #       run: strix -n -t ./ --scan-mode quick --max-budget 10
+  #     - name: Fail unless scan completed
+  #       run: |
+  #         run_json=$(ls -t strix_runs/*/run.json | head -1)
+  #         status=$(jq -r .status "$run_json")
+  #         if [ "$status" != "completed" ]; then
+  #           echo "Strix run status is '$status' — scan did not complete." >&2
+  #           exit 1
+  #         fi

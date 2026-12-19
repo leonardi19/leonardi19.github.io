@@ -41,7 +41,8 @@
       .replace(/&/g, "&amp;")
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;");
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
   }
 
   function safeExternalUrl(raw) {
@@ -74,7 +75,10 @@
   function safeCredentialUrl(raw) {
     if (!raw || typeof raw !== "string") return "";
     const trimmed = raw.trim();
-    if (trimmed.startsWith("assets/credentials/") && trimmed.toLowerCase().endsWith(".pdf")) {
+    if (trimmed.includes("..") || trimmed.includes("\\") || /%2e|%2f|%5c/i.test(trimmed)) {
+      return "";
+    }
+    if (/^assets\/credentials\/[A-Za-z0-9_./-]+\.pdf$/i.test(trimmed)) {
       return trimmed;
     }
     return safeExternalUrl(trimmed);
@@ -110,7 +114,7 @@
       <div class="cred-file-panel">
         <div class="cred-file-panel-head">
           <h4>${esc(f.title[state.lang])}</h4>
-          <span class="mono-id" style="font-size:0.72rem; color:rgba(244,247,248,0.68);">${f.files.length} PDF</span>
+          <span class="mono-id cred-file-count">${f.files.length} PDF</span>
         </div>
         <div class="cred-file-list">
           ${f.files
@@ -163,6 +167,8 @@
 
   let lastPdfTrigger = null;
   function openPdfModal(url, title, triggerEl) {
+    const safeUrl = safeCredentialUrl(url);
+    if (!safeUrl) return;
     const modal = document.getElementById("pdf-modal");
     const frame = document.getElementById("pdf-modal-frame");
     const titleEl = document.getElementById("pdf-modal-title");
@@ -172,10 +178,10 @@
 
     lastPdfTrigger = triggerEl || document.activeElement;
     titleEl.textContent = title || "Document PDF";
-    openLink.href = url;
-    dlLink.href = url;
-    dlLink.setAttribute("download", url.split("/").pop() || "document.pdf");
-    frame.src = url;
+    openLink.href = safeUrl;
+    dlLink.href = safeUrl;
+    dlLink.setAttribute("download", safeUrl.split("/").pop() || "document.pdf");
+    frame.src = safeUrl;
     modal.hidden = false;
     document.body.style.overflow = "hidden";
     const closeBtn = document.getElementById("pdf-modal-close");
@@ -344,7 +350,7 @@
       </section>
 
       <!-- 3. Asymmetric High-Contrast Bento (C) -->
-      <section class="editorial-section editorial-section--rule" style="padding-top: 64px; padding-bottom: 64px;">
+      <section class="editorial-section editorial-section--rule editorial-section--bento">
         <div class="wrap">
           <div class="sec-head">
             <h3>${esc(L.highlightsTitle)}</h3>
@@ -590,13 +596,13 @@
       <section class="editorial-section editorial-section--rule editorial-section--tight">
         <div class="wrap">
           <div class="sec-head"><h2>${esc(T.pedagogyHeading)}</h2></div>
-          <ul class="cv-bullets" style="font-size: 0.99rem; max-width: 78ch; margin-bottom: 48px;">
+          <ul class="cv-bullets cv-bullets--wide">
             ${T.pedagogyItems.map((item) => `<li>${esc(item)}</li>`).join("")}
           </ul>
 
           <div class="sec-head"><h2>${esc(T.methodsHeading)}</h2></div>
           <div class="tag-row">
-            ${T.methodsTags.map((tg) => `<span class="tag" style="padding: 7px 14px; font-size: 0.78rem;">${esc(tg)}</span>`).join("")}
+            ${T.methodsTags.map((tg) => `<span class="tag tag--lg">${esc(tg)}</span>`).join("")}
           </div>
         </div>
       </section>
@@ -671,9 +677,9 @@
             )
             .join("")}
 
-          <div style="margin-top: 56px;">
+          <div class="cv-service-block">
             <div class="sec-head"><h2>${esc(C.serviceHeading)}</h2></div>
-            <ul class="cv-bullets" style="font-size: 0.96rem; max-width: 78ch;">
+            <ul class="cv-bullets cv-bullets--service">
               ${C.serviceList.map((s) => `<li>${esc(s)}</li>`).join("")}
             </ul>
           </div>
@@ -737,11 +743,11 @@
               <p class="hidden-hp"><label>Ne pas remplir : <input name="bot-field" /></label></p>
               <div class="form-field">
                 <label for="f-name">${esc(L.formName)}</label>
-                <input id="f-name" name="name" type="text" required />
+                <input id="f-name" name="name" type="text" maxlength="120" autocomplete="name" required />
               </div>
               <div class="form-field">
                 <label for="f-email">${esc(L.formEmail)}</label>
-                <input id="f-email" name="email" type="email" required />
+                <input id="f-email" name="email" type="email" maxlength="180" autocomplete="email" required />
               </div>
               <div class="form-field">
                 <label for="f-subject">${esc(L.formSubject)}</label>
@@ -751,10 +757,10 @@
               </div>
               <div class="form-field">
                 <label for="f-message">${esc(L.formMessage)}</label>
-                <textarea id="f-message" name="message" rows="6" required>${esc(preMsg)}</textarea>
+                <textarea id="f-message" name="message" rows="6" maxlength="4000" required>${esc(preMsg)}</textarea>
               </div>
               <button type="submit" class="btn-primary-dark">${esc(L.formSubmit)}</button>
-              <p style="font-size: 0.78rem; color: var(--ink-faint); margin: 12px 0 0;">${esc(L.formNote)}</p>
+              <p class="form-note">${esc(L.formNote)}</p>
             </form>
           </div>
         </div>
