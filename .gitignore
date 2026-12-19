@@ -1,0 +1,6 @@
+# Dossier préparatoire Google Drive — exclu du déploiement public web
+Academic_Credentials_Dr_DJOSSOU/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc

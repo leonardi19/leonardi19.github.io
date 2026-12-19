@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr Mahuna Jean-Léonardi DJOSSOU, M.D. — Pédiatrie &amp; Réanimation Néonatale</title>
+  <meta name="description" content="Portfolio académique et clinique du Dr Mahuna Jean-Léonardi DJOSSOU, M.D. — Médecin en spécialisation de Pédiatrie (DFMS, CHU de Martinique ; DES, Université de Parakou). Recherche en réanimation néonatale, CPAP, infectiologie pédiatrique." />
+  <meta name="author" content="Mahuna Jean-Léonardi Djossou" />
+  <meta name="theme-color" content="#07161D" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Dr Mahuna Jean-Léonardi DJOSSOU, M.D. — Portfolio Académique" />
+  <meta property="og:description" content="Pédiatrie · Réanimation Néonatale · Recherche Clinique (CHU de Martinique · Université de Parakou). Publications, communications, enseignement et CV." />
+  <meta property="og:image" content="assets/img/portrait-studio-color.jpg" />
+
+  <!-- Signature Editorial Typography: Cormorant Garamond + Plus Jakarta Sans + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="icon" type="image/jpeg" href="assets/img/portrait-studio-color.jpg" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skipLink">Aller au contenu principal</a>
+
+  <!-- Scroll Progress Hairline -->
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Floating Translucent Pill Navigation (Direction C) -->
+  <header class="float-nav-wrap" role="banner">
+    <div class="float-nav">
+      <a href="#about" class="brand" data-nav="about" aria-label="Accueil - Dr Djossou">
+        <span class="brand-name">Dr M. J.-L. <strong>Djossou</strong></span>
+      </a>
+
+      <nav class="nav-links" id="primary-nav" aria-label="Navigation principale">
+        <a href="#about" class="nav-link is-active" data-nav="about" data-i18n="navAbout">À propos</a>
+        <a href="#research" class="nav-link" data-nav="research" data-i18n="navResearch">Recherche</a>
+        <a href="#publications" class="nav-link" data-nav="publications" data-i18n="navPubs">Publications</a>
+        <a href="#teaching" class="nav-link" data-nav="teaching" data-i18n="navTeaching">Enseignement &amp; Clinique</a>
+        <a href="#cv" class="nav-link" data-nav="cv" data-i18n="navCv">CV</a>
+      </nav>
+
+      <div class="nav-controls">
+        <button id="lang-toggle" class="ctrl-btn" type="button" aria-label="Changer de langue (FR/EN)" title="Français / English">
+          <span class="lang-pill">FR</span><span class="sep">/</span><span class="lang-pill muted">EN</span>
+        </button>
+        <button id="theme-toggle" class="ctrl-btn icon-only" type="button" aria-label="Basculer le thème clair/sombre" title="Thème clair / sombre">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <a href="#contact" class="nav-cta" data-nav="contact" data-i18n="navContact">Contact</a>
+        <button id="menu-toggle" class="ctrl-btn icon-only mobile-only" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="primary-nav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Full-Bleed Dynamic View Root -->
+  <main class="main-content" id="main-content" tabindex="-1">
+    <div id="view-root" class="view-root"></div>
+  </main>
+
+  <!-- Editorial Midnight Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-monogram">Dr M. J.-L. <em>Djossou</em>, M.D.</span>
+        <span class="footer-sub" data-i18n="footerMeta">Pédiatrie &amp; Réanimation Néonatale · Fort-de-France &amp; Parakou</span>
+      </div>
+      <div class="footer-links">
+        <a href="publications.bib" download="djossou_publications.bib" class="footer-link">BibTeX (.bib)</a>
+        <a href="https://www.linkedin.com/in/jean-leonardi-djossou-29aa23201" target="_blank" rel="noopener noreferrer" class="footer-link">LinkedIn ↗</a>
+        <a href="https://orcid.org/0009-0003-9573-1518" target="_blank" rel="noopener noreferrer" class="footer-link">ORCID ↗</a>
+        <a href="#cv" data-nav="cv" class="footer-link" data-i18n="navCv">CV</a>
+        <a href="#contact" data-nav="contact" class="footer-link" data-i18n="navContact">Contact</a>
+      </div>
+    </div>
+    <div class="footer-copy">
+      <span>© <span id="footer-year">2026</span> Dr Mahuna Jean-Léonardi DJOSSOU, M.D. · ONMB N° 4460/ONMB/BOR/2024</span>
+      <span class="mono-id">ORCID 0009-0003-9573-1518</span>
+    </div>
+  </footer>
+
+  <!-- Integrated Direct PDF Viewer Modal -->
+  <div id="pdf-modal" class="pdf-modal" role="dialog" aria-modal="true" aria-labelledby="pdf-modal-title" hidden>
+    <div class="pdf-modal-backdrop" data-close-pdf="1"></div>
+    <div class="pdf-modal-panel">
+      <div class="pdf-modal-head">
+        <div class="pdf-modal-meta">
+          <span class="pdf-modal-eyebrow">Copie filigranée · Vérification directe</span>
+          <h2 id="pdf-modal-title" class="pdf-modal-title">Document PDF</h2>
+        </div>
+        <div class="pdf-modal-actions">
+          <a id="pdf-modal-open" href="#" target="_blank" rel="noopener noreferrer" class="pdf-modal-btn">Ouvrir ↗</a>
+          <a id="pdf-modal-download" href="#" download class="pdf-modal-btn pdf-modal-btn--gold">Télécharger</a>
+          <button type="button" id="pdf-modal-close" class="pdf-modal-close" aria-label="Fermer la visionneuse" data-close-pdf="1">×</button>
+        </div>
+      </div>
+      <div class="pdf-modal-body">
+        <iframe id="pdf-modal-frame" title="Visionneuse PDF intégrée" src="about:blank"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
